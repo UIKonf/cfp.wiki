@@ -18,24 +18,37 @@ You can find a description of the capabilities in [mode.rb](https://github.com/U
 
 ### `inactive`
 
-No log in, access only static pages.
+* No log in
+* Only static pages.
 
 ### `cfp`
 
-Users can log in, create and comment on proposals.
+* Log in
+* Create, update, and delete proposals
+* Create and delete comments
 
 ### `review`
 
-Users can log in, update and comment on proposals. No new proposals can be created.
+* Log in
+* Update and delete proposals
+* Create and delete comments
 
 ### `hold`
 
-Users can log in and view proposals and comments.
+* Log in
+* View and delete proposals
+* View and delete comments
 
 ### `selection`
 
-Users can log in, view proposals and comments, and select their favourite proposals.
+* Log in
+* View and delete proposals
+* View and delete comments
+* Create and update selection
 
 ### `archive`
 
-Users can log in, view proposals, comments, and their selections.
+* Log in
+* View and delete proposals
+* View and delete comments
+* View selection
