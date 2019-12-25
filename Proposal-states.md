@@ -12,7 +12,7 @@ Only the author can access and edit the proposal.
 The proposal is visible to logged in users and they can add a comment when the
 application is in the `cfp` and `review` modes.
 
-### `published`
+### `withdrawn`
 
 Only the author can access and edit the proposal. Users can see it has been withdrawn.
 
