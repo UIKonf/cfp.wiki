@@ -1,4 +1,5 @@
 ![states](https://user-images.githubusercontent.com/346164/71371033-1aa95c00-25b0-11ea-9b28-9c004dda97c5.png)
+[source](https://gist.github.com/garriguv/9cfb3c77086a110e8cb490824cf9fb64)
 
 # Description of states
 
