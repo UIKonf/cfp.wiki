@@ -2,7 +2,7 @@ When the application is in `hold` mode, now's the time to do a pre-selection of 
 
 Start by [[exporting proposals]], distribute this to the review committee. Once they've made the decision, you can use the rails console to pre-select the proposals.
 
-## Pre-select a proposal
+## Preselecting a proposal
 
 Start a console:
 
