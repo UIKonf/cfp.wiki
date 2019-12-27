@@ -12,7 +12,7 @@ heroku run rails console
 
 Update the proposal `state` to `preselected`:
 
-```bash
+```ruby
 Proposal.find(<id>).preselected!
 ```
 
