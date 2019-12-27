@@ -14,6 +14,8 @@ If `<mode>` is not one of known modes, it'll default to `cfp`.
 
 # Description of modes
 
+![application](https://user-images.githubusercontent.com/346164/71523874-cdd0c880-28c2-11ea-9394-cd1b54d32f5c.png)
+
 You can find a description of the capabilities in [mode.rb](https://github.com/UIKonf/cfp/blob/master/app/models/mode.rb).
 
 ### `inactive`
