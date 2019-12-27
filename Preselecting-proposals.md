@@ -17,3 +17,19 @@ Proposal.find(<id>).preselected!
 ```
 
 Note: Once the application is in `selection` mode, only pre-selected proposals will be visible.
+
+## I preselected the wrong proposal
+
+No worries, you just need to switch its `state` back to `published`.
+
+Start a console:
+
+```bash
+heroku run rails console
+```
+
+Update the proposal `state` to `published`:
+
+```ruby
+Proposal.find(<id>).published!
+```
