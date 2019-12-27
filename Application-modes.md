@@ -29,17 +29,23 @@ You can find a description of the capabilities in [mode.rb](https://github.com/U
 * Create, update, and delete proposals
 * Create and delete comments
 
+Users can add proposals and comments.
+
 ### `review`
 
 * Log in
 * Update and delete proposals
 * Create and delete comments
 
+Users cannot add new proposals, but they can add comments.
+
 ### `hold`
 
 * Log in
 * View and delete proposals
 * View and delete comments
+
+Read-only mode while the review committee does a pre-selection of proposals.
 
 ### `selection`
 
@@ -48,9 +54,13 @@ You can find a description of the capabilities in [mode.rb](https://github.com/U
 * View and delete comments
 * Create and update selection
 
+Users can select the proposals they'd like to see.
+
 ### `archive`
 
 * Log in
 * View and delete proposals
 * View and delete comments
 * View selection
+
+Read-only mode where users can see their selection.
