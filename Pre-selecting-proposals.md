@@ -1,0 +1,19 @@
+When the application is in `hold` mode, now's the time to do a pre-selection of the proposals.
+
+Start by [[exporting proposals]], distribute this to the review committee. Once they've made the decision, you can use the rails console to pre-select the proposals.
+
+## Pre-select a proposal
+
+Start a console:
+
+```bash
+heroku run rails console
+```
+
+Update the proposal `state` to `preselected`:
+
+```bash
+Proposal.find(<id>).preselected!
+```
+
+Note: Once the application is in `selection` mode, only pre-selected proposals will be visible.
