@@ -14,4 +14,6 @@ pg_restore --verbose --clean --no-acl --no-owner \
   -d cfp_development latest.dump
 ```
 
+:warning: Be mindful.
+
 [Documentation](https://devcenter.heroku.com/articles/heroku-postgres-import-export).
