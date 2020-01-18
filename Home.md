@@ -11,6 +11,7 @@ Welcome to the CfP wiki!
 
 * [[Deployment]]
 * [[Monitoring]]
+* [[Database operations]]
 
 # Application documentation
 
