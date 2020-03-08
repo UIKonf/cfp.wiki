@@ -42,10 +42,18 @@ Users cannot add new proposals, but they can add comments.
 ### `hold`
 
 * Log in
-* View and delete proposals
+* View, edit, and delete proposals
 * View and delete comments
 
-Read-only mode while the review committee does a pre-selection of proposals.
+Read-update mode while the review committee does a pre-selection of proposals.
+
+### `refine`
+
+* Log in
+* View, edit, and delete proposals
+* View and delete comments
+
+Read-update mode with pre-selected proposals.
 
 ### `selection`
 
